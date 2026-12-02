@@ -237,7 +237,10 @@ def card(t, slug, name, signature, specs):
         y += rh
         body += (f'<rect x="0" y="{fmt(y)}" width="{W}" height="1" fill="{th["rule"]}" '
                  f'fill-opacity="{th["rule_o"]}"/>')
-    write(f'card-{slug}-{t}.svg', W, y + 1, body, f'{name}, {signature}')
+    # Top margin, so the wordmark sits as far from the table cell's top edge as from its sides.
+    pad = 10
+    write(f'card-{slug}-{t}.svg', W, y + 1 + pad, f'<g transform="translate(0 {pad})">{body}</g>',
+          f'{name}, {signature}')
 
 
 # ---------------------------------------------------------------- footer
