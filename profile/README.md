@@ -104,7 +104,7 @@ A volume knob for your desk, a music player for your pocket and speakers to play
 </td>
 <td width="50%" valign="top">
 
-<a href="https://www.reactivepixels.com/kits/pigeon"><img src="./assets/pigeon.webp" width="100%" alt="The four Pigeon kits in putty: the walkie, the Papernet printer with a note rising from the slot, the messenger and the keychain" /></a>
+<a href="https://www.reactivepixels.com/kits/pigeon"><img src="./assets/pigeon-kits.webp" width="100%" alt="The four Pigeon kits in putty: the walkie, the Papernet printer with a note rising from the slot, the messenger and the keychain" /></a>
 
 **[Pigeon](https://www.reactivepixels.com/kits/pigeon)** <sub>`COMMS KITS / BUILT FOR YOUR FLOCK`</sub>
 
