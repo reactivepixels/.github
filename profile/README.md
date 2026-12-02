@@ -22,7 +22,7 @@ from file to DAC. For Navidrome and OpenSubsonic servers, and your own files.
 
 `brew install --cask reactivepixels/eko/eko`
 
-**[Download](https://github.com/reactivepixels/eko/releases/latest)** · [Website](https://www.reactivepixels.com/eko) · [Source](https://github.com/reactivepixels/eko)
+**[Download](https://github.com/reactivepixels/eko/releases/latest)** · [Website](https://www.reactivepixels.com/eko) · [Source](https://github.com/reactivepixels/eko)<br /><img align="left" src="./assets/spacer.svg" width="1" height="7" alt="" />
 
 </td>
 <td width="50%" valign="middle">
@@ -56,7 +56,7 @@ line on it is true of your machine, apart from the horn.
 
 `brew install reactivepixels/tap/sparklebios`
 
-[Website](https://www.reactivepixels.com/sparklebios) · [Source](https://github.com/reactivepixels/sparklebios)
+[Website](https://www.reactivepixels.com/sparklebios) · [Source](https://github.com/reactivepixels/sparklebios)<br /><img align="left" src="./assets/spacer.svg" width="1" height="7" alt="" />
 
 </td>
 </tr>
@@ -71,7 +71,7 @@ line on it is true of your machine, apart from the horn.
 A lo-fi companion that lives in your Mac menu bar and moves in time with whatever your Mac is
 playing, live and on-device. Beats to relax, study and work to, with a face.
 
-[Preview](https://www.reactivepixels.com/grooveunit)
+[Preview](https://www.reactivepixels.com/grooveunit)<br /><img align="left" src="./assets/spacer.svg" width="1" height="7" alt="" />
 
 </td>
 <td width="50%" valign="middle">
@@ -95,20 +95,20 @@ playing, live and on-device. Beats to relax, study and work to, with a face.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://www.reactivepixels.com/kits/b-side"><img src="./assets/b-side.webp" width="100%" alt="The B-Side kits in oat: a desk volume knob, a pocket music player and a speaker dock" /></a>
+<a href="https://www.reactivepixels.com/kits/b-side"><img src="./assets/b-side-pad.webp" width="100%" alt="The B-Side kits in oat: a desk volume knob, a pocket music player and a speaker dock" /></a>
 
 **[B-Side](https://www.reactivepixels.com/kits/b-side)** <sub>`AUDIO KITS / PAINTED FLAT MATTE`</sub>
 
-A volume knob for your desk, a music player for your pocket and speakers to play it.
+A volume knob for your desk, a music player for your pocket and speakers to play it.<br /><img align="left" src="./assets/spacer.svg" width="1" height="7" alt="" />
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://www.reactivepixels.com/kits/pigeon"><img src="./assets/pigeon-kits.webp" width="100%" alt="The four Pigeon kits in putty: the walkie, the Papernet printer with a note rising from the slot, the messenger and the keychain" /></a>
+<a href="https://www.reactivepixels.com/kits/pigeon"><img src="./assets/pigeon-kits-pad.webp" width="100%" alt="The four Pigeon kits in putty: the walkie, the Papernet printer with a note rising from the slot, the messenger and the keychain" /></a>
 
 **[Pigeon](https://www.reactivepixels.com/kits/pigeon)** <sub>`COMMS KITS / BUILT FOR YOUR FLOCK`</sub>
 
-Paper, voice and text for the people you care about. Internet first, radio when it is down.
+Paper, voice and text for the people you care about. Internet first, radio when it is down.<br /><img align="left" src="./assets/spacer.svg" width="1" height="7" alt="" />
 
 </td>
 </tr>
