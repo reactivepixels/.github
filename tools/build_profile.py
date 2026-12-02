@@ -175,8 +175,7 @@ def header(t):
 
 
 # ---------------------------------------------------------------- section heads
-SECTIONS = (('range', 'RANGE', 'RPXL-001 TO 003'),
-            ('kits', 'KITS', 'PRINTED BY YOU'),
+SECTIONS = (('kits', 'KITS', 'PRINTED BY YOU'),
             ('source', 'SOURCE', 'OPEN, ON GITHUB'))
 
 

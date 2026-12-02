@@ -8,11 +8,6 @@
 <br />
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-range-dark.svg" />
-  <img src="./assets/section-range-light.svg" width="100%" alt="Range. RPXL-001 to 003." />
-</picture>
-
 <table>
 <tr>
 <td width="50%" valign="top">
