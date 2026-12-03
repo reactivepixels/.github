@@ -77,7 +77,10 @@ playing, live and on-device. Beats to relax, study and work to, with a face.
 <td width="50%" valign="middle">
 
 <a href="https://www.reactivepixels.com/grooveunit">
-  <img src="./assets/grooveunit.webp" width="100%" alt="Three pixel-art characters in headphones nodding along to the music" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/grooveunit-scene-dark.webp" />
+    <img src="./assets/grooveunit-scene-light.webp" width="100%" alt="Sam, in gold headphones, and Otis the turtle dancing between two speakers, with a fire hydrant and a potted succulent at either end" />
+  </picture>
 </a>
 
 </td>
